@@ -138,8 +138,8 @@ export default defineUserConfig({
           collapsible: true,
           children: [
             "/ai-tech/VLA与具身智能入门笔记.md",
-            "/ai-tech/h3-ncnn-vulkan本地部署：3GB显存跑满血MiniMax-H3.md",
-            "/ai-tech/EwokOS与KUDA：8年手搓的微内核系统与CUDA兼容层行不行.md",
+            "/ai-tech/太疯狂了！3GB显存就能本地运行满血MiniMax-H3.md",
+            "/ai-tech/英伟达护城河塌了？杭州大神8年手搓平替，CUDA在GitHub被「开源」了.md",
           ],
         },
         {
