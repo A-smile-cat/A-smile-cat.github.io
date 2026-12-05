@@ -139,6 +139,7 @@ export default defineUserConfig({
           children: [
             "/ai-tech/VLA与具身智能入门笔记.md",
             "/ai-tech/h3-ncnn-vulkan本地部署：3GB显存跑满血MiniMax-H3.md",
+            "/ai-tech/EwokOS与KUDA：8年手搓的微内核系统与CUDA兼容层行不行.md",
           ],
         },
         {
